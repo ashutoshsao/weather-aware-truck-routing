@@ -1,0 +1,13 @@
+.git
+.venv
+.railway
+.env
+.env.*
+**/.env
+**/.env.*
+**/__pycache__
+**/node_modules
+**/dist
+**/test-results
+**/*.pyc
+staticfiles

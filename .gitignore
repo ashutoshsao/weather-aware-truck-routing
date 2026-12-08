@@ -1,0 +1,11 @@
+.env
+.env.*
+!.env.example
+.venv/
+.railway/
+__pycache__/
+*.py[cod]
+node_modules/
+frontend/dist/
+frontend/test-results/
+staticfiles/

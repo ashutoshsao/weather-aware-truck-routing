@@ -1,0 +1,11 @@
+[project]
+name = "spotter-weather-routing"
+version = "0.1.0"
+requires-python = ">=3.12"
+dependencies = [
+    "django>=5.2,<5.3",
+    "djangorestframework>=3.16.1,<3.17",
+    "gunicorn>=23,<25",
+    "tzdata>=2025.2",
+    "whitenoise>=6.9,<7",
+]

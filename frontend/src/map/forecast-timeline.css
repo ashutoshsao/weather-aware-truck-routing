@@ -1,0 +1,80 @@
+.forecast-timeline {
+  --forecast-ink: #172d40;
+  --forecast-muted: #526575;
+  --forecast-surface: #f2f6f7;
+  --forecast-amber: #f8bc54;
+  --forecast-coral: #ee7852;
+  --forecast-red: #bf3047;
+  display: grid;
+  gap: 0.65rem;
+  padding: 0.9rem;
+  color: var(--forecast-ink);
+  background: var(--forecast-surface);
+  border: 1px solid #c6d1d8;
+  border-radius: 0.65rem;
+}
+
+.forecast-timeline__heading,
+.forecast-timeline__controls,
+.forecast-timeline__legend {
+  display: flex;
+  align-items: center;
+  gap: 0.65rem;
+}
+
+.forecast-timeline__heading { justify-content: space-between; flex-wrap: wrap; }
+.forecast-timeline__title { font-weight: 700; }
+.forecast-timeline__track { flex: 1; min-width: 0; }
+.forecast-timeline__track input { display: block; width: 100%; margin: 0; accent-color: var(--forecast-ink); }
+.forecast-timeline__toggle input { accent-color: var(--forecast-ink); }
+
+.forecast-timeline__ticks {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 0.35rem;
+  padding-top: 0.4rem;
+  background: repeating-linear-gradient(90deg, #8799a6 0 1px, transparent 1px 12.5%) top / 100% 3px no-repeat;
+}
+
+.forecast-timeline__time,
+.forecast-timeline__ticks {
+  font-family: ui-monospace, "SFMono-Regular", Consolas, monospace;
+  font-variant-numeric: tabular-nums;
+}
+
+.forecast-timeline__time { margin: 0; font-size: 0.85rem; }
+.forecast-timeline__status { margin: 0; }
+.forecast-timeline__ticks,
+.forecast-timeline__status,
+.forecast-timeline__toggle,
+.forecast-timeline__legend { font-size: 0.75rem; color: var(--forecast-muted); }
+.forecast-timeline__legend { flex-wrap: wrap; }
+.forecast-timeline__scale {
+  width: 3.5rem;
+  height: 0.3rem;
+  border-radius: 0.2rem;
+  background: linear-gradient(90deg, var(--forecast-amber), var(--forecast-coral), var(--forecast-red));
+}
+
+.forecast-timeline__gap::before {
+  content: "";
+  display: inline-block;
+  width: 0.45rem;
+  height: 0.45rem;
+  margin-inline: 0.15rem 0.3rem;
+  border-radius: 50%;
+  background: #687b89;
+}
+
+.forecast-timeline button {
+  justify-self: start;
+  min-height: 2rem;
+  padding: 0.25rem 0.6rem;
+  color: var(--forecast-ink);
+  background: #fff;
+  border: 1px solid #98aab6;
+  border-radius: 0.35rem;
+}
+
+.forecast-timeline button:disabled { opacity: 0.55; }
+.forecast-timeline :focus-visible { outline: 2px solid #245679; outline-offset: 3px; }
